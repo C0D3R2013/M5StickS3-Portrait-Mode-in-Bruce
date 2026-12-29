@@ -73,7 +73,7 @@ int gsetRotation(bool set) {
         //{"Portrait (+90)",  [&]() { result = ROTATION > 0 ? ROTATION - 1 : 3; } },
         //{"Portrait (-90)",  [&]() { result = ROTATION == 3 ? 0 : ROTATION + 1; }},
 
-#endif
+
     };
     addOptionToMainMenu();
     if (set) loopOptions(options);
